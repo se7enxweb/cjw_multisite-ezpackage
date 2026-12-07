@@ -3365,7 +3365,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 2,
+                "position": 9,
                 "definition_identifier": "gallery",
                 "view_type": "grid_gallery",
                 "item_view_type": "gallery_grid",
@@ -3378,7 +3378,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 3,
+                "position": 10,
                 "definition_identifier": "title",
                 "view_type": "boat_brown",
                 "item_view_type": "standard",
@@ -3391,7 +3391,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 10,
+                "position": 17,
                 "definition_identifier": "list",
                 "view_type": "grid",
                 "item_view_type": "event",
@@ -3495,7 +3495,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 4,
+                "position": 11,
                 "definition_identifier": "gallery",
                 "view_type": "thumb_gallery",
                 "item_view_type": "gallery_thumb",
@@ -3508,7 +3508,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 5,
+                "position": 12,
                 "definition_identifier": "title",
                 "view_type": "boat_brown",
                 "item_view_type": "standard",
@@ -3625,7 +3625,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 8,
+                "position": 15,
                 "definition_identifier": "list",
                 "view_type": "list",
                 "item_view_type": "standard_with_intro",
@@ -3638,7 +3638,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 9,
+                "position": 16,
                 "definition_identifier": "spacer",
                 "view_type": "line",
                 "item_view_type": "standard",
@@ -3716,7 +3716,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 1,
+                "position": 8,
                 "definition_identifier": "title",
                 "view_type": "boat_blue",
                 "item_view_type": "standard",
@@ -3729,7 +3729,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 6,
+                "position": 13,
                 "definition_identifier": "list",
                 "view_type": "grid_tiles",
                 "item_view_type": "tile",
@@ -3742,7 +3742,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 7,
+                "position": 14,
                 "definition_identifier": "spacer",
                 "view_type": "line",
                 "item_view_type": "standard",
@@ -3872,7 +3872,7 @@
                 "layout_id": 900019,
                 "parent_id": 0,
                 "placeholder": "root",
-                "position": 0,
+                "position": 1,
                 "definition_identifier": "gallery",
                 "view_type": "carousel",
                 "item_view_type": "carousel",
@@ -4746,6 +4746,97 @@
                 "position": 1,
                 "definition_identifier": "tpl_block",
                 "view_type": "tpl_block",
+                "item_view_type": "standard",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900939,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 0,
+                "definition_identifier": "title",
+                "view_type": "title",
+                "item_view_type": "standard",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900940,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 2,
+                "definition_identifier": "gallery",
+                "view_type": "slider",
+                "item_view_type": "slide",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900941,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 3,
+                "definition_identifier": "gallery",
+                "view_type": "sushi_bar",
+                "item_view_type": "overlay",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900942,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 4,
+                "definition_identifier": "gallery",
+                "view_type": "sushi_bar",
+                "item_view_type": "line_il",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900943,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 5,
+                "definition_identifier": "gallery",
+                "view_type": "sushi_bar",
+                "item_view_type": "line",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900944,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 6,
+                "definition_identifier": "gallery",
+                "view_type": "sushi_bar",
+                "item_view_type": "standard_with_intro",
+                "name": "",
+                "status": 2
+            },
+            {
+                "id": 900945,
+                "zone_id": 900192,
+                "layout_id": 900019,
+                "parent_id": 0,
+                "placeholder": "root",
+                "position": 7,
+                "definition_identifier": "title",
+                "view_type": "boat_brown",
                 "item_view_type": "standard",
                 "name": "",
                 "status": 2
@@ -8656,13 +8747,13 @@
                 "id": 9068807,
                 "block_id": 900688,
                 "name": "next_and_previous",
-                "value": "0"
+                "value": "1"
             },
             {
                 "id": 9068808,
                 "block_id": 900688,
                 "name": "number_of_thumbnails",
-                "value": "1"
+                "value": "3"
             },
             {
                 "id": 9068809,
@@ -8698,7 +8789,7 @@
                 "id": 9068814,
                 "block_id": 900688,
                 "name": "show_pagination",
-                "value": "0"
+                "value": "1"
             },
             {
                 "id": 9068815,
@@ -8716,7 +8807,7 @@
                 "id": 9068817,
                 "block_id": 900688,
                 "name": "vertical_whitespace:enabled",
-                "value": "0"
+                "value": "1"
             },
             {
                 "id": 9068818,
@@ -9340,7 +9431,7 @@
                 "id": 9076608,
                 "block_id": 900766,
                 "name": "number_of_thumbnails",
-                "value": "2"
+                "value": "4"
             },
             {
                 "id": 9076609,
@@ -14044,7 +14135,7 @@
                 "id": 9027008,
                 "block_id": 900270,
                 "name": "number_of_thumbnails",
-                "value": "1"
+                "value": "2"
             },
             {
                 "id": 9027009,
@@ -17009,6 +17100,912 @@
                 "block_id": 900918,
                 "name": "vertical_whitespace:size",
                 "value": ""
+            },
+            {
+                "id": 9093816,
+                "block_id": 900939,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093817,
+                "block_id": 900939,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093818,
+                "block_id": 900939,
+                "name": "level",
+                "value": "2"
+            },
+            {
+                "id": 9093819,
+                "block_id": 900939,
+                "name": "link",
+                "value": "{\"link_type\":null,\"link\":null,\"link_suffix\":null,\"new_window\":false}"
+            },
+            {
+                "id": 9093820,
+                "block_id": 900939,
+                "name": "link:link_suffix",
+                "value": ""
+            },
+            {
+                "id": 9093821,
+                "block_id": 900939,
+                "name": "link:link_type",
+                "value": ""
+            },
+            {
+                "id": 9093822,
+                "block_id": 900939,
+                "name": "link:new_window",
+                "value": "0"
+            },
+            {
+                "id": 9093823,
+                "block_id": 900939,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093824,
+                "block_id": 900939,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093825,
+                "block_id": 900939,
+                "name": "tag",
+                "value": "h3"
+            },
+            {
+                "id": 9093826,
+                "block_id": 900939,
+                "name": "title",
+                "value": "Galerie als Karussel"
+            },
+            {
+                "id": 9093827,
+                "block_id": 900939,
+                "name": "title_icon:css_class",
+                "value": ""
+            },
+            {
+                "id": 9093828,
+                "block_id": 900939,
+                "name": "title_icon:enabled",
+                "value": ""
+            },
+            {
+                "id": 9093829,
+                "block_id": 900939,
+                "name": "use_link",
+                "value": "0"
+            },
+            {
+                "id": 9093830,
+                "block_id": 900939,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093831,
+                "block_id": 900939,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093832,
+                "block_id": 900939,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093833,
+                "block_id": 900940,
+                "name": "autoplay",
+                "value": "0"
+            },
+            {
+                "id": 9093834,
+                "block_id": 900940,
+                "name": "autoplay_time",
+                "value": "1"
+            },
+            {
+                "id": 9093835,
+                "block_id": 900940,
+                "name": "class_filter",
+                "value": ""
+            },
+            {
+                "id": 9093836,
+                "block_id": 900940,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093837,
+                "block_id": 900940,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093838,
+                "block_id": 900940,
+                "name": "enable_lightbox",
+                "value": "0"
+            },
+            {
+                "id": 9093839,
+                "block_id": 900940,
+                "name": "image_attribute",
+                "value": "image"
+            },
+            {
+                "id": 9093840,
+                "block_id": 900940,
+                "name": "infinite_loop",
+                "value": "0"
+            },
+            {
+                "id": 9093841,
+                "block_id": 900940,
+                "name": "limit",
+                "value": ""
+            },
+            {
+                "id": 9093842,
+                "block_id": 900940,
+                "name": "next_and_previous",
+                "value": "1"
+            },
+            {
+                "id": 9093843,
+                "block_id": 900940,
+                "name": "number_of_thumbnails",
+                "value": "3"
+            },
+            {
+                "id": 9093844,
+                "block_id": 900940,
+                "name": "parent_node_id",
+                "value": ""
+            },
+            {
+                "id": 9093845,
+                "block_id": 900940,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093846,
+                "block_id": 900940,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093847,
+                "block_id": 900940,
+                "name": "show_details",
+                "value": "0"
+            },
+            {
+                "id": 9093848,
+                "block_id": 900940,
+                "name": "show_details_on_hover",
+                "value": "0"
+            },
+            {
+                "id": 9093849,
+                "block_id": 900940,
+                "name": "show_pagination",
+                "value": "0"
+            },
+            {
+                "id": 9093850,
+                "block_id": 900940,
+                "name": "thumbnail_size",
+                "value": "small"
+            },
+            {
+                "id": 9093851,
+                "block_id": 900940,
+                "name": "thumbnails_to_move",
+                "value": ""
+            },
+            {
+                "id": 9093852,
+                "block_id": 900940,
+                "name": "transition",
+                "value": "slide"
+            },
+            {
+                "id": 9093853,
+                "block_id": 900940,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093854,
+                "block_id": 900940,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093855,
+                "block_id": 900940,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093856,
+                "block_id": 900941,
+                "name": "autoplay",
+                "value": "0"
+            },
+            {
+                "id": 9093857,
+                "block_id": 900941,
+                "name": "autoplay_time",
+                "value": "1"
+            },
+            {
+                "id": 9093858,
+                "block_id": 900941,
+                "name": "class_filter",
+                "value": ""
+            },
+            {
+                "id": 9093859,
+                "block_id": 900941,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093860,
+                "block_id": 900941,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093861,
+                "block_id": 900941,
+                "name": "enable_lightbox",
+                "value": "0"
+            },
+            {
+                "id": 9093862,
+                "block_id": 900941,
+                "name": "image_attribute",
+                "value": "image"
+            },
+            {
+                "id": 9093863,
+                "block_id": 900941,
+                "name": "infinite_loop",
+                "value": "0"
+            },
+            {
+                "id": 9093864,
+                "block_id": 900941,
+                "name": "limit",
+                "value": ""
+            },
+            {
+                "id": 9093865,
+                "block_id": 900941,
+                "name": "next_and_previous",
+                "value": "1"
+            },
+            {
+                "id": 9093866,
+                "block_id": 900941,
+                "name": "number_of_thumbnails",
+                "value": "3"
+            },
+            {
+                "id": 9093867,
+                "block_id": 900941,
+                "name": "parent_node_id",
+                "value": ""
+            },
+            {
+                "id": 9093868,
+                "block_id": 900941,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093869,
+                "block_id": 900941,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093870,
+                "block_id": 900941,
+                "name": "show_details",
+                "value": "0"
+            },
+            {
+                "id": 9093871,
+                "block_id": 900941,
+                "name": "show_details_on_hover",
+                "value": "0"
+            },
+            {
+                "id": 9093872,
+                "block_id": 900941,
+                "name": "show_pagination",
+                "value": "1"
+            },
+            {
+                "id": 9093873,
+                "block_id": 900941,
+                "name": "thumbnail_size",
+                "value": "small"
+            },
+            {
+                "id": 9093874,
+                "block_id": 900941,
+                "name": "thumbnails_to_move",
+                "value": ""
+            },
+            {
+                "id": 9093875,
+                "block_id": 900941,
+                "name": "transition",
+                "value": "fade"
+            },
+            {
+                "id": 9093876,
+                "block_id": 900941,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093877,
+                "block_id": 900941,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093878,
+                "block_id": 900941,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093879,
+                "block_id": 900942,
+                "name": "autoplay",
+                "value": "0"
+            },
+            {
+                "id": 9093880,
+                "block_id": 900942,
+                "name": "autoplay_time",
+                "value": "1"
+            },
+            {
+                "id": 9093881,
+                "block_id": 900942,
+                "name": "class_filter",
+                "value": ""
+            },
+            {
+                "id": 9093882,
+                "block_id": 900942,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093883,
+                "block_id": 900942,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093884,
+                "block_id": 900942,
+                "name": "enable_lightbox",
+                "value": "0"
+            },
+            {
+                "id": 9093885,
+                "block_id": 900942,
+                "name": "image_attribute",
+                "value": "image"
+            },
+            {
+                "id": 9093886,
+                "block_id": 900942,
+                "name": "infinite_loop",
+                "value": "0"
+            },
+            {
+                "id": 9093887,
+                "block_id": 900942,
+                "name": "limit",
+                "value": ""
+            },
+            {
+                "id": 9093888,
+                "block_id": 900942,
+                "name": "next_and_previous",
+                "value": "1"
+            },
+            {
+                "id": 9093889,
+                "block_id": 900942,
+                "name": "number_of_thumbnails",
+                "value": "3"
+            },
+            {
+                "id": 9093890,
+                "block_id": 900942,
+                "name": "parent_node_id",
+                "value": ""
+            },
+            {
+                "id": 9093891,
+                "block_id": 900942,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093892,
+                "block_id": 900942,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093893,
+                "block_id": 900942,
+                "name": "show_details",
+                "value": "0"
+            },
+            {
+                "id": 9093894,
+                "block_id": 900942,
+                "name": "show_details_on_hover",
+                "value": "0"
+            },
+            {
+                "id": 9093895,
+                "block_id": 900942,
+                "name": "show_pagination",
+                "value": "1"
+            },
+            {
+                "id": 9093896,
+                "block_id": 900942,
+                "name": "thumbnail_size",
+                "value": "small"
+            },
+            {
+                "id": 9093897,
+                "block_id": 900942,
+                "name": "thumbnails_to_move",
+                "value": ""
+            },
+            {
+                "id": 9093898,
+                "block_id": 900942,
+                "name": "transition",
+                "value": "fade"
+            },
+            {
+                "id": 9093899,
+                "block_id": 900942,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093900,
+                "block_id": 900942,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093901,
+                "block_id": 900942,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093902,
+                "block_id": 900943,
+                "name": "autoplay",
+                "value": "0"
+            },
+            {
+                "id": 9093903,
+                "block_id": 900943,
+                "name": "autoplay_time",
+                "value": "1"
+            },
+            {
+                "id": 9093904,
+                "block_id": 900943,
+                "name": "class_filter",
+                "value": ""
+            },
+            {
+                "id": 9093905,
+                "block_id": 900943,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093906,
+                "block_id": 900943,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093907,
+                "block_id": 900943,
+                "name": "enable_lightbox",
+                "value": "0"
+            },
+            {
+                "id": 9093908,
+                "block_id": 900943,
+                "name": "image_attribute",
+                "value": "image"
+            },
+            {
+                "id": 9093909,
+                "block_id": 900943,
+                "name": "infinite_loop",
+                "value": "1"
+            },
+            {
+                "id": 9093910,
+                "block_id": 900943,
+                "name": "limit",
+                "value": ""
+            },
+            {
+                "id": 9093911,
+                "block_id": 900943,
+                "name": "next_and_previous",
+                "value": "1"
+            },
+            {
+                "id": 9093912,
+                "block_id": 900943,
+                "name": "number_of_thumbnails",
+                "value": "3"
+            },
+            {
+                "id": 9093913,
+                "block_id": 900943,
+                "name": "parent_node_id",
+                "value": ""
+            },
+            {
+                "id": 9093914,
+                "block_id": 900943,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093915,
+                "block_id": 900943,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093916,
+                "block_id": 900943,
+                "name": "show_details",
+                "value": "0"
+            },
+            {
+                "id": 9093917,
+                "block_id": 900943,
+                "name": "show_details_on_hover",
+                "value": "0"
+            },
+            {
+                "id": 9093918,
+                "block_id": 900943,
+                "name": "show_pagination",
+                "value": "1"
+            },
+            {
+                "id": 9093919,
+                "block_id": 900943,
+                "name": "thumbnail_size",
+                "value": "small"
+            },
+            {
+                "id": 9093920,
+                "block_id": 900943,
+                "name": "thumbnails_to_move",
+                "value": ""
+            },
+            {
+                "id": 9093921,
+                "block_id": 900943,
+                "name": "transition",
+                "value": "fade"
+            },
+            {
+                "id": 9093922,
+                "block_id": 900943,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093923,
+                "block_id": 900943,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093924,
+                "block_id": 900943,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093925,
+                "block_id": 900944,
+                "name": "autoplay",
+                "value": "0"
+            },
+            {
+                "id": 9093926,
+                "block_id": 900944,
+                "name": "autoplay_time",
+                "value": "1"
+            },
+            {
+                "id": 9093927,
+                "block_id": 900944,
+                "name": "class_filter",
+                "value": ""
+            },
+            {
+                "id": 9093928,
+                "block_id": 900944,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093929,
+                "block_id": 900944,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093930,
+                "block_id": 900944,
+                "name": "enable_lightbox",
+                "value": "0"
+            },
+            {
+                "id": 9093931,
+                "block_id": 900944,
+                "name": "image_attribute",
+                "value": "image"
+            },
+            {
+                "id": 9093932,
+                "block_id": 900944,
+                "name": "infinite_loop",
+                "value": "1"
+            },
+            {
+                "id": 9093933,
+                "block_id": 900944,
+                "name": "limit",
+                "value": ""
+            },
+            {
+                "id": 9093934,
+                "block_id": 900944,
+                "name": "next_and_previous",
+                "value": "1"
+            },
+            {
+                "id": 9093935,
+                "block_id": 900944,
+                "name": "number_of_thumbnails",
+                "value": "3"
+            },
+            {
+                "id": 9093936,
+                "block_id": 900944,
+                "name": "parent_node_id",
+                "value": ""
+            },
+            {
+                "id": 9093937,
+                "block_id": 900944,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093938,
+                "block_id": 900944,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093939,
+                "block_id": 900944,
+                "name": "show_details",
+                "value": "0"
+            },
+            {
+                "id": 9093940,
+                "block_id": 900944,
+                "name": "show_details_on_hover",
+                "value": "0"
+            },
+            {
+                "id": 9093941,
+                "block_id": 900944,
+                "name": "show_pagination",
+                "value": "1"
+            },
+            {
+                "id": 9093942,
+                "block_id": 900944,
+                "name": "thumbnail_size",
+                "value": "small"
+            },
+            {
+                "id": 9093943,
+                "block_id": 900944,
+                "name": "thumbnails_to_move",
+                "value": ""
+            },
+            {
+                "id": 9093944,
+                "block_id": 900944,
+                "name": "transition",
+                "value": "fade"
+            },
+            {
+                "id": 9093945,
+                "block_id": 900944,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093946,
+                "block_id": 900944,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093947,
+                "block_id": 900944,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093948,
+                "block_id": 900945,
+                "name": "css_class",
+                "value": ""
+            },
+            {
+                "id": 9093949,
+                "block_id": 900945,
+                "name": "css_id",
+                "value": ""
+            },
+            {
+                "id": 9093950,
+                "block_id": 900945,
+                "name": "level",
+                "value": "2"
+            },
+            {
+                "id": 9093951,
+                "block_id": 900945,
+                "name": "link",
+                "value": "{\"link_type\":null,\"link\":null,\"link_suffix\":null,\"new_window\":false}"
+            },
+            {
+                "id": 9093952,
+                "block_id": 900945,
+                "name": "link:link_suffix",
+                "value": ""
+            },
+            {
+                "id": 9093953,
+                "block_id": 900945,
+                "name": "link:link_type",
+                "value": ""
+            },
+            {
+                "id": 9093954,
+                "block_id": 900945,
+                "name": "link:new_window",
+                "value": "0"
+            },
+            {
+                "id": 9093955,
+                "block_id": 900945,
+                "name": "set_container",
+                "value": "1"
+            },
+            {
+                "id": 9093956,
+                "block_id": 900945,
+                "name": "set_container:size",
+                "value": ""
+            },
+            {
+                "id": 9093957,
+                "block_id": 900945,
+                "name": "tag",
+                "value": "h1"
+            },
+            {
+                "id": 9093958,
+                "block_id": 900945,
+                "name": "title",
+                "value": "Title"
+            },
+            {
+                "id": 9093959,
+                "block_id": 900945,
+                "name": "title_icon:css_class",
+                "value": ""
+            },
+            {
+                "id": 9093960,
+                "block_id": 900945,
+                "name": "title_icon:enabled",
+                "value": ""
+            },
+            {
+                "id": 9093961,
+                "block_id": 900945,
+                "name": "use_link",
+                "value": "0"
+            },
+            {
+                "id": 9093962,
+                "block_id": 900945,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
+            },
+            {
+                "id": 9093963,
+                "block_id": 900945,
+                "name": "vertical_whitespace:enabled",
+                "value": "1"
+            },
+            {
+                "id": 9093964,
+                "block_id": 900945,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093965,
+                "block_id": 900688,
+                "name": "vertical_whitespace:top",
+                "value": "none"
+            },
+            {
+                "id": 9093966,
+                "block_id": 900688,
+                "name": "vertical_whitespace:bottom",
+                "value": "mini"
             }
         ],
         "explayouts_collection": [
@@ -17483,6 +18480,46 @@
                 "offset_value": 0,
                 "limit_value": 1,
                 "status": 2
+            },
+            {
+                "id": 900257,
+                "block_id": 900940,
+                "collection_type": "dynamic",
+                "offset_value": 0,
+                "limit_value": 0,
+                "status": 2
+            },
+            {
+                "id": 900258,
+                "block_id": 900941,
+                "collection_type": "dynamic",
+                "offset_value": 0,
+                "limit_value": 0,
+                "status": 2
+            },
+            {
+                "id": 900259,
+                "block_id": 900942,
+                "collection_type": "dynamic",
+                "offset_value": 0,
+                "limit_value": 0,
+                "status": 2
+            },
+            {
+                "id": 900260,
+                "block_id": 900943,
+                "collection_type": "dynamic",
+                "offset_value": 0,
+                "limit_value": 0,
+                "status": 2
+            },
+            {
+                "id": 900261,
+                "block_id": 900944,
+                "collection_type": "dynamic",
+                "offset_value": 0,
+                "limit_value": 0,
+                "status": 2
             }
         ],
         "explayouts_collection_item": [
@@ -17779,6 +18816,36 @@
                 "collection_id": 900256,
                 "query_type": "exponential_content_search",
                 "parameters": "{\"use_current_location\":false,\"parent_location_id\":31936,\"sort_type\":\"date_published\",\"sort_direction\":\"descending\",\"query_type\":\"list\",\"only_main_locations\":true,\"exclude_current_location\":true,\"filter_by_content_type\":true,\"content_types\":[\"ng_container\"],\"content_types_filter\":\"include\",\"filter_by_section\":false,\"sections\":[],\"filter_by_object_state\":false,\"object_states\":[]}"
+            },
+            {
+                "id": 900191,
+                "collection_id": 900257,
+                "query_type": "exponential_content_search",
+                "parameters": "{\"use_current_location\":false,\"parent_location_id\":31958,\"sort_type\":\"defined_by_parent\",\"sort_direction\":\"descending\",\"query_type\":\"list\",\"only_main_locations\":true,\"exclude_current_location\":true,\"filter_by_content_type\":false,\"content_types\":[],\"content_types_filter\":null,\"filter_by_section\":false,\"sections\":[],\"filter_by_object_state\":false,\"object_states\":[]}"
+            },
+            {
+                "id": 900192,
+                "collection_id": 900258,
+                "query_type": "exponential_content_search",
+                "parameters": "{\"use_current_location\":false,\"parent_location_id\":31958,\"sort_type\":\"defined_by_parent\",\"sort_direction\":\"descending\",\"query_type\":\"list\",\"only_main_locations\":true,\"exclude_current_location\":true,\"filter_by_content_type\":false,\"content_types\":[],\"content_types_filter\":null,\"filter_by_section\":false,\"sections\":[],\"filter_by_object_state\":false,\"object_states\":[]}"
+            },
+            {
+                "id": 900193,
+                "collection_id": 900259,
+                "query_type": "exponential_content_search",
+                "parameters": "{\"use_current_location\":false,\"parent_location_id\":31958,\"sort_type\":\"defined_by_parent\",\"sort_direction\":\"descending\",\"query_type\":\"list\",\"only_main_locations\":true,\"exclude_current_location\":true,\"filter_by_content_type\":false,\"content_types\":[],\"content_types_filter\":null,\"filter_by_section\":false,\"sections\":[],\"filter_by_object_state\":false,\"object_states\":[]}"
+            },
+            {
+                "id": 900194,
+                "collection_id": 900260,
+                "query_type": "exponential_content_search",
+                "parameters": "{\"use_current_location\":false,\"parent_location_id\":31958,\"sort_type\":\"defined_by_parent\",\"sort_direction\":\"descending\",\"query_type\":\"list\",\"only_main_locations\":true,\"exclude_current_location\":true,\"filter_by_content_type\":false,\"content_types\":[],\"content_types_filter\":null,\"filter_by_section\":false,\"sections\":[],\"filter_by_object_state\":false,\"object_states\":[]}"
+            },
+            {
+                "id": 900195,
+                "collection_id": 900261,
+                "query_type": "exponential_content_search",
+                "parameters": "{\"use_current_location\":false,\"parent_location_id\":31958,\"sort_type\":\"defined_by_parent\",\"sort_direction\":\"descending\",\"query_type\":\"list\",\"only_main_locations\":true,\"exclude_current_location\":true,\"filter_by_content_type\":false,\"content_types\":[],\"content_types_filter\":null,\"filter_by_section\":false,\"sections\":[],\"filter_by_object_state\":false,\"object_states\":[]}"
             }
         ],
         "explayouts_rule": [
@@ -18103,6 +19170,21 @@
             },
             "900190": {
                 "parameters.parent_location_id": "cjw-starter-n-1511"
+            },
+            "900191": {
+                "parameters.parent_location_id": "cjw-starter-n-1437"
+            },
+            "900192": {
+                "parameters.parent_location_id": "cjw-starter-n-1437"
+            },
+            "900193": {
+                "parameters.parent_location_id": "cjw-starter-n-1437"
+            },
+            "900194": {
+                "parameters.parent_location_id": "cjw-starter-n-1437"
+            },
+            "900195": {
+                "parameters.parent_location_id": "cjw-starter-n-1437"
             }
         },
         "explayouts_rule_target": {
