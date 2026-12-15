@@ -47,16 +47,36 @@ a content tree, layouts, the rules that show them and a few site settings (`exte
 (`postInstallApplySiteSpec`); without a spec it does nothing. No AI provider is needed; an assistant may write the
 file, and every spec is checked the same way.
 
+**Without a spec the step does nothing**: no `EXP_SITE_SPEC` and no `[site_spec] File=` means the site is installed
+exactly as before. A spec is never applied unless you name one.
+
+The package ships an example, `site-spec/example.json`: an "Example site" folder below the root of the starter
+site (`"parent": { "remote_id": "cjw-starter-o-root" }`, so the pages are part of the site and get its URLs) with
+a News folder, two articles and an About page, one layout and the rule that shows it on the new folder. The layout
+(`example_home`, type `layout_2`) has a title, a rich text block and a list of the latest news in its main zone,
+and takes its header and footer from the starter's shared layout `cjw-starter-l-2` ("Starter - C - Header /
+Footer") through zone links. Two things a spec of your own for this design needs as well: the design draws only
+layouts whose name starts with `Starter - ` (`cjw_jumper.ini [LayoutSettings] LayoutNamePrefixes`), and the
+starter site's own rules have priorities up to 1120, so the example's rule has 2000 (the higher priority wins). It
+uses only the `folder` and `article` classes of `sevenx_classes` and the standard blocks, so it applies to a fresh
+installation. Name it to try the step:
+
 ```bash
-EXP_SITE_SPEC=garden.json ./console exp:install --package=cjw_multisite --apply
+EXP_SITE_SPEC=site-spec/example.json ./console exp:install --package=cjw_multisite --languages=eng-US,ger-DE --apply
 ```
+
+A relative path is read from the root of the installation first; when there is no such file there, it is read
+from the imported site package, which is where `site-spec/example.json` is. An absolute path is read as it is. To
+build your own site, copy the example, change it (the format, every key and the field values per datatype are in
+`SITE_SPEC.md`; the JSON Schema is `extension/explayouts_core/share/spec/site-spec-1.schema.json`), check it with
+`./console exp:layouts:spec validate <file>` on an installation, and name your file instead.
 
 or in `kickstart.ini` for the kickstarter:
 
 ```ini
 [site_spec]
-# the spec file; a relative path is read from the root of the installation
-File=garden.json
+# the spec file; a relative path is read from the root of the installation, else from the site package
+File=site-spec/example.json
 # true (default): content and layouts are published and rules enabled; false: drafts only
 Publish=true
 # the user the site is built as (default: the administrator of the installation)
