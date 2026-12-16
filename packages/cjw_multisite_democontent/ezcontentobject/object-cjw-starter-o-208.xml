@@ -10,7 +10,7 @@
           <text/>
         </ezobject:attribute>
         <ezobject:attribute xmlns:ezremote="http://ez.no/ezobject" ezremote:id="2509" ezremote:identifier="video_type" name="Video type" type="sckenhancedselection">
-          <data-int>0</data-int>
+          <data-int>1</data-int>
           <data-float>0</data-float>
           <data-text/>
         </ezobject:attribute>
